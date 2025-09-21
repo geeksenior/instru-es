@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instruções Administrativas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .instruction-card {
+            transition: all 0.3s ease;
+        }
+        .instruction-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .active-tab {
+            border-bottom: 3px solid #3B82F6;
+            color: #3B82F6;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-blue-600 text-white py-6 shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <i data-feather="book-open" class="w-8 h-8"></i>
+                    <h1 class="text-2xl font-bold">Manual Administrativo</h1>
+                </div>
+                <div class="hidden md:flex space-x-4">
+                </div>
+                <button class="md:hidden">
+                    <i data-feather="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Search and Filter -->
+        <div class="mb-8">
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                    <div class="relative flex-grow">
+                        <input type="text" placeholder="Buscar instrução..." class="w-full pl-10 pr-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <i data-feather="search" class="absolute left-3 top-3 text-gray-400"></i>
+                    </div>
+                    <div class="flex space-x-2 overflow-x-auto pb-2 md:pb-0">
+                        <button class="px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm whitespace-nowrap active-tab">Todas</button>
+                        <button class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm whitespace-nowrap">RH</button>
+                        <button class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm whitespace-nowrap">Financeiro</button>
+                        <button class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm whitespace-nowrap">Jurídico</button>
+                        <button class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm whitespace-nowrap">Operações</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Instructions Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Instruction Card 1 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden instruction-card" data-aos="fade-up">
+                <div class="p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-100 p-3 rounded-full">
+                            <i data-feather="users" class="text-blue-600 w-5 h-5"></i>
+                        </div>
+                        <h3 class="ml-3 font-semibold text-lg">Recrutamento</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Processo completo para atrair e selecionar novos talentos para a organização.</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">Definir perfil: habilidades e competências necessárias</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">Divulgar a vaga: redes sociais, sites de emprego</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">Selecionar candidatos: análise de currículos</span>
+                        </div>
+                    </div>
+                    <button class="mt-4 text-blue-600 font-medium flex items-center text-sm">
+                        Ver processo completo
+                        <i data-feather="chevron-right" class="ml-1 w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Instruction Card 2 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden instruction-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-purple-100 p-3 rounded-full">
+                            <i data-feather="clock" class="text-purple-600 w-5 h-5"></i>
+                        </div>
+                        <h3 class="ml-3 font-semibold text-lg">Horas Extras</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Como calcular corretamente as horas extras trabalhadas pelos colaboradores.</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i data-feather="dollar-sign" class="text-purple-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">Salário mensal ÷ 220 = Valor da hora normal</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="plus" class="text-purple-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">50% adicional em dias úteis</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="plus" class="text-purple-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">100% adicional em domingos/feriados</span>
+                        </div>
+                    </div>
+                    <button class="mt-4 text-blue-600 font-medium flex items-center text-sm">
+                        Ver exemplo completo
+                        <i data-feather="chevron-right" class="ml-1 w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Instruction Card 3 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden instruction-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-100 p-3 rounded-full">
+                            <i data-feather="file-text" class="text-green-600 w-5 h-5"></i>
+                        </div>
+                        <h3 class="ml-3 font-semibold text-lg">DRE vs Balanço</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Diferenças entre Demonstração do Resultado do Exercício e Balanço Patrimonial.</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i data-feather="bar-chart-2" class="text-green-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">DRE: mostra lucro ou prejuízo em um período</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="layers" class="text-green-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">Balanço: situação financeira em determinada data</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="alert-circle" class="text-green-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">DRE = resultado, Balanço = patrimônio</span>
+                        </div>
+                    </div>
+                    <button class="mt-4 text-blue-600 font-medium flex items-center text-sm">
+                        Comparação detalhada
+                        <i data-feather="chevron-right" class="ml-1 w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Instruction Card 4 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden instruction-card" data-aos="fade-up">
+                <div class="p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-yellow-100 p-3 rounded-full">
+                            <i data-feather="package" class="text-yellow-600 w-5 h-5"></i>
+                        </div>
+                        <h3 class="ml-3 font-semibold text-lg">Gestão de Estoque</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Métodos eficientes para organização e controle de estoque.</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i data-feather="list" class="text-yellow-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">Catalogar itens com código e descrição</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="repeat" class="text-yellow-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">Método PEPS para produtos perecíveis</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="trending-up" class="text-yellow-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">Curva ABC para classificação de itens</span>
+                        </div>
+                    </div>
+                    <button class="mt-4 text-blue-600 font-medium flex items-center text-sm">
+                        Ver métodos completos
+                        <i data-feather="chevron-right" class="ml-1 w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Instruction Card 5 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden instruction-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-red-100 p-3 rounded-full">
+                            <i data-feather="file-plus" class="text-red-600 w-5 h-5"></i>
+                        </div>
+                        <h3 class="ml-3 font-semibold text-lg">Abertura de Empresa</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Documentos necessários para formalizar a abertura de uma empresa.</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i data-feather="user" class="text-red-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">Documentos pessoais dos sócios</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="file" class="text-red-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">Contrato Social ou Requerimento</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="home" class="text-red-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">Comprovante de endereço da empresa</span>
+                        </div>
+                    </div>
+                    <button class="mt-4 text-blue-600 font-medium flex items-center text-sm">
+                        Lista completa
+                        <i data-feather="chevron-right" class="ml-1 w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Instruction Card 6 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden instruction-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-indigo-100 p-3 rounded-full">
+                            <i data-feather="shield" class="text-indigo-600 w-5 h-5"></i>
+                        </div>
+                        <h3 class="ml-3 font-semibold text-lg">Normas Regulamentadoras</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Principais NRs que toda empresa deve conhecer e aplicar.</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i data-feather="alert-triangle" class="text-indigo-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">NR-6: EPI (Equipamentos de Proteção)</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="heart" class="text-indigo-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">NR-7: PCMSO (Saúde Ocupacional)</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="zap" class="text-indigo-500 mt-1 mr-2 w-4 h-4"></i>
+                            <span class="text-sm">NR-10: Segurança em Eletricidade</span>
+                        </div>
+                    </div>
+                    <button class="mt-4 text-blue-600 font-medium flex items-center text-sm">
+                        Ver todas as NRs
+                        <i data-feather="chevron-right" class="ml-1 w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI Section -->
+        <div class="mt-12 bg-gradient-to-r from-blue-500 to-purple-600 rounded-xl shadow-lg overflow-hidden" data-aos="fade-up">
+            <div class="p-8 text-white">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 mb-6 md:mb-0">
+                        <h2 class="text-2xl font-bold mb-4">Inteligência Artificial na Administração</h2>
+                        <p class="mb-4">Como a IA pode transformar e otimizar os processos administrativos da sua empresa.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="mr-2 mt-1 w-4 h-4"></i>
+                                <span>Automação de tarefas repetitivas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="mr-2 mt-1 w-4 h-4"></i>
+                                <span>Organização inteligente de documentos</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="mr-2 mt-1 w-4 h-4"></i>
+                                <span>Análise preditiva de dados</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="md:w-1/2 flex justify-center">
+                        <div class="bg-white/20 backdrop-blur-sm rounded-lg p-6 max-w-md">
+                            <h3 class="font-semibold mb-3">O que nossa IA faz</h3>
+                            <p class="text-sm mb-4">Nossa IA especializada em administração automatiza processos, organiza documentos e responde dúvidas complexas em segundos.</p>
+                            <div class="bg-white/10 p-3 rounded">
+                                <p class="text-xs italic">Exemplo: "Como calcular corretamente as férias proporcionais de um funcionário que pediu demissão após 8 meses de trabalho?"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script type="module">
+import Chatbox from 'https://cdn.jsdelivr.net/npm/@chatvolt/embeds@latest/dist/chatbox/index.js';
+
+const widget = await Chatbox.initBubble({
+  agentId: 'cmftwei610jutvk9phoa5j9vo',
+});
+</script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+    
+</body>
+</html>
